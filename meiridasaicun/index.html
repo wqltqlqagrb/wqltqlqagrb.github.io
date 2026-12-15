@@ -1,0 +1,1035 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="每日大赛寸止大赛反差大赛官方页面，聚焦每日大赛、寸止大赛与反差大赛的赛事日程、赛制解析、选手档案与观赛入口，提供清晰报名与结果查询服务。">
+<meta name="keywords" content="每日大赛,寸止大赛,反差大赛,赛事日程,报名入口">
+<meta property="og:title" content="每日大赛寸止大赛反差大赛_赛事日程与赛制解析_报名入口">
+<meta property="og:description" content="每日大赛、寸止大赛与反差大赛的官方聚合页，提供赛程、赛制、选手档案、报名与结果查询。">
+<title>每日大赛寸止大赛反差大赛_赛事日程与赛制解析_报名入口</title>
+<style>
+  :root{
+    --brand:#2f6f6a;
+    --brand-deep:#1d4a47;
+    --brand-soft:#e6f1ef;
+    --accent:#d9773f;
+    --accent-soft:#fbeade;
+    --ink:#1b2530;
+    --ink-2:#41505f;
+    --line:#d8e0ddd8;
+    --bg:#f6f9f8;
+    --card:#ffffff;
+    --radius:14px;
+    --shadow:0 6px 22px rgba(24,52,49,.09);
+    --shadow-lg:0 14px 38px rgba(24,52,49,.16);
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:clamp(15px,1.05vw,17px);
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:inherit;text-decoration:none;}
+  ul{list-style:none;margin:0;padding:0;}
+  h1,h2,h3,p{margin:0;}
+  button{font:inherit;cursor:pointer;}
+
+  /* ---------- 顶部 ---------- */
+  .site-header{
+    position:sticky;top:0;z-index:60;
+    background:rgba(246,249,248,.92);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .header-inner{
+    max-width:1200px;margin:0 auto;padding:.7rem 1.2rem;
+    display:flex;align-items:center;gap:1rem;
+  }
+  .logo{
+    font-size:clamp(1rem,1.5vw,1.25rem);
+    font-weight:800;letter-spacing:.04em;
+    color:var(--brand-deep);
+    display:flex;align-items:center;gap:.5rem;
+    white-space:nowrap;
+  }
+  .logo .dot{
+    width:.62rem;height:.62rem;border-radius:50%;
+    background:linear-gradient(135deg,var(--brand),var(--accent));
+    display:inline-block;
+  }
+  .nav{margin-left:auto;}
+  .nav ul{display:flex;gap:.2rem;align-items:center;}
+  .nav a{
+    padding:.45rem .7rem;border-radius:9px;
+    font-size:.92rem;color:var(--ink-2);
+    transition:background .2s,color .2s;
+  }
+  .nav a:hover,.nav a:focus-visible{background:var(--brand-soft);color:var(--brand-deep);outline:none;}
+  .nav a.active{background:var(--brand);color:#fff;}
+  .burger{
+    margin-left:auto;display:none;
+    border:1px solid var(--line);background:#fff;border-radius:10px;
+    padding:.4rem .6rem;color:var(--brand-deep);font-size:1.1rem;line-height:1;
+  }
+  .search-wrap{position:relative;display:flex;align-items:center;}
+  .search-wrap input{
+    width:clamp(120px,15vw,190px);
+    padding:.45rem .7rem;border-radius:9px;
+    border:1px solid var(--line);background:#fff;color:var(--ink);
+    font-size:.88rem;
+    transition:border-color .2s,box-shadow .2s,width .2s;
+  }
+  .search-wrap input:focus{
+    outline:none;border-color:var(--brand);
+    box-shadow:0 0 0 3px rgba(47,111,106,.16);
+  }
+
+  /* ---------- 通用容器 ---------- */
+  .container{max-width:1200px;margin:0 auto;padding:0 1.2rem;}
+  section{padding:clamp(2.4rem,5vw,4.2rem) 0;}
+  .section-head{margin-bottom:1.8rem;max-width:760px;}
+  .eyebrow{
+    display:inline-block;font-size:.78rem;letter-spacing:.18em;
+    color:var(--accent);font-weight:700;text-transform:uppercase;
+    margin-bottom:.5rem;
+  }
+  .section-head h2{
+    font-size:clamp(1.4rem,2.6vw,2rem);
+    line-height:1.3;color:var(--brand-deep);letter-spacing:.01em;
+  }
+  .section-head p{color:var(--ink-2);margin-top:.6rem;}
+
+  /* ---------- Hero ---------- */
+  .hero{
+    position:relative;overflow:hidden;
+    background:linear-gradient(135deg,#eef6f4 0%,#e3f0ee 46%,#f7efe7 100%);
+    padding:clamp(2.6rem,6vw,5rem) 0;
+  }
+  .hero::after{
+    content:"";position:absolute;inset:auto -8% -40% auto;
+    width:46vw;height:46vw;border-radius:50%;
+    background:radial-gradient(circle at 30% 30%,rgba(217,119,63,.18),transparent 62%);
+    pointer-events:none;
+  }
+  .hero-grid{
+    display:grid;
+    grid-template-columns:1.08fr .92fr;
+    gap:clamp(1.4rem,4vw,3rem);
+    align-items:center;position:relative;z-index:1;
+  }
+  .hero h1{
+    font-size:clamp(1.7rem,4.4vw,2.9rem);
+    line-height:1.24;color:var(--brand-deep);letter-spacing:.01em;
+  }
+  .hero h1 span{color:var(--accent);}
+  .hero-lead{color:var(--ink-2);margin-top:1rem;max-width:52ch;}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem;}
+  .btn{
+    display:inline-flex;align-items:center;gap:.45rem;
+    padding:.78rem 1.35rem;border-radius:11px;
+    font-weight:700;font-size:.95rem;border:1px solid transparent;
+    transition:transform .18s,box-shadow .18s,background .2s,color .2s;
+  }
+  .btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(47,111,106,.28);}
+  .btn-primary:hover,.btn-primary:focus-visible{background:var(--brand-deep);transform:translateY(-2px);}
+  .btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--line);}
+  .btn-ghost:hover,.btn-ghost:focus-visible{border-color:var(--brand);transform:translateY(-2px);}
+  .hero-stats{
+    display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:2rem;
+  }
+  .stat{
+    background:rgba(255,255,255,.72);
+    border:1px solid rgba(47,111,106,.14);
+    border-radius:12px;padding:.85rem .9rem;
+  }
+  .stat b{display:block;font-size:clamp(1.15rem,2.2vw,1.6rem);color:var(--brand-deep);line-height:1.2;}
+  .stat span{font-size:.8rem;color:var(--ink-2);}
+  .hero-visual{
+    border-radius:var(--radius);overflow:hidden;
+    box-shadow:var(--shadow-lg);border:1px solid var(--line);
+    background:#fff;
+  }
+  .hero-visual img{aspect-ratio:4/3;object-fit:cover;width:100%;}
+
+  /* ---------- 亮点卡 ---------- */
+  .highlights{
+    display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));
+    gap:1rem;
+  }
+  .h-card{
+    background:var(--card);border:1px solid var(--line);
+    border-radius:var(--radius);padding:1.25rem;
+    transition:transform .22s,box-shadow .22s,border-color .22s;
+  }
+  .h-card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:rgba(47,111,106,.4);}
+  .h-icon{
+    width:2.5rem;height:2.5rem;border-radius:11px;
+    display:grid;place-items:center;font-size:1.2rem;
+    background:var(--brand-soft);color:var(--brand-deep);margin-bottom:.8rem;
+  }
+  .h-card h3{font-size:1.02rem;color:var(--brand-deep);margin-bottom:.35rem;}
+  .h-card p{font-size:.9rem;color:var(--ink-2);}
+
+  /* ---------- 赛事模块筛选 ---------- */
+  .filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem;align-items:center;}
+  .tag{
+    border:1px solid var(--line);background:#fff;color:var(--ink-2);
+    padding:.4rem .95rem;border-radius:999px;font-size:.86rem;
+    transition:background .2s,color .2s,border-color .2s;
+  }
+  .tag:hover{border-color:var(--brand);color:var(--brand-deep);}
+  .tag.is-active{background:var(--brand);color:#fff;border-color:var(--brand);}
+  .cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fill,minmax(272px,1fr));
+    gap:1.1rem;
+  }
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    overflow:hidden;display:flex;flex-direction:column;
+    transition:transform .22s,box-shadow .22s;
+  }
+  .card:hover{transform:translateY(-5px);box-shadow:var(--shadow);}
+  .card-img{position:relative;overflow:hidden;}
+  .card-img img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s ease;}
+  .card:hover .card-img img{transform:scale(1.05);}
+  .card-badge{
+    position:absolute;left:.7rem;top:.7rem;
+    background:rgba(27,37,48,.82);color:#fff;
+    font-size:.74rem;padding:.24rem .6rem;border-radius:999px;
+    letter-spacing:.05em;
+  }
+  .card-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+  .card-body h3{font-size:1.05rem;color:var(--brand-deep);line-height:1.4;}
+  .card-body p{font-size:.9rem;color:var(--ink-2);flex:1;}
+  .card-meta{display:flex;flex-wrap:wrap;gap:.5rem;font-size:.78rem;color:#6a7885;}
+  .card-foot{
+    display:flex;align-items:center;gap:.6rem;
+    padding-top:.7rem;border-top:1px dashed var(--line);margin-top:.3rem;
+  }
+  .icon-btn{
+    display:inline-flex;align-items:center;gap:.35rem;
+    border:1px solid var(--line);background:#fff;color:var(--ink-2);
+    padding:.34rem .62rem;border-radius:9px;font-size:.8rem;
+    transition:background .2s,color .2s,border-color .2s,transform .15s;
+  }
+  .icon-btn:hover{border-color:var(--brand);color:var(--brand-deep);}
+  .icon-btn:active{transform:scale(.96);}
+  .icon-btn.is-liked{background:var(--accent-soft);border-color:var(--accent);color:#a1501f;}
+  .icon-btn.is-saved{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-deep);}
+  .empty-tip{
+    grid-column:1/-1;text-align:center;color:var(--ink-2);
+    padding:2.4rem 1rem;background:#fff;border:1px dashed var(--line);border-radius:var(--radius);
+  }
+
+  /* ---------- 赛制解析（双栏） ---------- */
+  .split{
+    display:grid;grid-template-columns:1.05fr .95fr;
+    gap:clamp(1.2rem,3.4vw,2.6rem);align-items:center;
+  }
+  .split-img{
+    border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);
+    border:1px solid var(--line);
+  }
+  .split-img img{aspect-ratio:5/4;object-fit:cover;width:100%;}
+  .rule-list{display:grid;gap:.9rem;margin-top:1.2rem;}
+  .rule{
+    display:flex;gap:.85rem;background:#fff;border:1px solid var(--line);
+    border-radius:12px;padding:.95rem 1rem;
+  }
+  .rule-num{
+    flex:0 0 auto;width:1.9rem;height:1.9rem;border-radius:50%;
+    background:var(--brand-soft);color:var(--brand-deep);
+    display:grid;place-items:center;font-weight:800;font-size:.85rem;
+  }
+  .rule h3{font-size:.98rem;color:var(--brand-deep);}
+  .rule p{font-size:.88rem;color:var(--ink-2);}
+
+  /* ---------- 赛程时间线 ---------- */
+  .timeline{position:relative;margin-top:1.4rem;padding-left:1.5rem;}
+  .timeline::before{
+    content:"";position:absolute;left:.42rem;top:.4rem;bottom:.4rem;
+    width:2px;background:linear-gradient(var(--brand),var(--accent));
+    border-radius:2px;opacity:.55;
+  }
+  .tl-item{position:relative;padding:0 0 1.5rem 1.2rem;}
+  .tl-item::before{
+    content:"";position:absolute;left:-1.42rem;top:.5rem;
+    width:.72rem;height:.72rem;border-radius:50%;
+    background:#fff;border:2px solid var(--brand);
+    box-shadow:0 0 0 3px rgba(47,111,106,.14);
+  }
+  .tl-date{font-size:.8rem;color:var(--accent);font-weight:700;letter-spacing:.05em;}
+  .tl-item h3{font-size:1rem;color:var(--brand-deep);margin:.15rem 0 .2rem;}
+  .tl-item p{font-size:.9rem;color:var(--ink-2);}
+
+  /* ---------- 选手/反差档案 ---------- */
+  .people{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.1rem;}
+  .person{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    overflow:hidden;transition:transform .22s,box-shadow .22s;
+  }
+  .person:hover{transform:translateY(-5px);box-shadow:var(--shadow);}
+  .person img{aspect-ratio:1/1;object-fit:cover;width:100%;}
+  .person-info{padding:.95rem 1.05rem 1.15rem;}
+  .person-info h3{font-size:1rem;color:var(--brand-deep);}
+  .person-role{font-size:.8rem;color:var(--accent);font-weight:700;}
+  .person-info p{font-size:.86rem;color:var(--ink-2);margin-top:.4rem;}
+  .person-info .link{
+    display:inline-block;margin-top:.6rem;font-size:.84rem;color:var(--brand);
+    border-bottom:1px solid rgba(47,111,106,.4);
+  }
+  .person-info .link:hover{color:var(--brand-deep);border-color:var(--brand-deep);}
+
+  /* ---------- FAQ ---------- */
+  .faq{max-width:880px;margin:0 auto;display:grid;gap:.7rem;}
+  .faq-item{
+    background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;
+    transition:border-color .2s,box-shadow .2s;
+  }
+  .faq-item.open{border-color:rgba(47,111,106,.4);box-shadow:var(--shadow);}
+  .faq-q{
+    width:100%;display:flex;align-items:center;justify-content:space-between;gap:1rem;
+    background:none;border:none;text-align:left;
+    padding:1rem 1.1rem;font-size:.96rem;font-weight:700;color:var(--brand-deep);
+  }
+  .faq-q:focus-visible{outline:2px solid var(--brand);outline-offset:-3px;}
+  .faq-q .chev{transition:transform .25s;color:var(--accent);font-size:.9rem;}
+  .faq-item.open .chev{transform:rotate(180deg);}
+  .faq-a{
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+    padding:0 1.1rem;color:var(--ink-2);font-size:.9rem;
+  }
+  .faq-item.open .faq-a{max-height:340px;padding-bottom:1.1rem;}
+
+  /* ---------- CTA ---------- */
+  .cta{
+    background:linear-gradient(135deg,var(--brand-deep),#28615d 60%,#3a7a6f);
+    color:#f2f8f7;border-radius:18px;
+    padding:clamp(1.8rem,4.5vw,3rem);
+    display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+  }
+  .cta h2{color:#fff;font-size:clamp(1.3rem,2.5vw,1.9rem);line-height:1.3;}
+  .cta p{color:#d6e9e6;margin-top:.7rem;font-size:.94rem;}
+  .cta .btn-ghost{background:#fff;color:var(--brand-deep);}
+  .cta-actions{display:flex;flex-wrap:wrap;gap:.7rem;justify-content:flex-end;}
+
+  /* ---------- 悬浮控件 ---------- */
+  .toaster{
+    position:fixed;left:50%;bottom:5.5rem;transform:translate(-50%,18px);
+    background:rgba(27,37,48,.92);color:#fff;padding:.6rem 1.1rem;border-radius:10px;
+    font-size:.86rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+    z-index:99;
+  }
+  .toaster.show{opacity:1;transform:translate(-50%,0);}
+  .to-top{
+    position:fixed;right:1.1rem;bottom:1.3rem;z-index:70;
+    width:2.9rem;height:2.9rem;border-radius:50%;
+    border:1px solid var(--line);background:#fff;color:var(--brand-deep);
+    box-shadow:var(--shadow);display:grid;place-items:center;font-size:1.05rem;
+    opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+  }
+  .to-top.show{opacity:1;pointer-events:auto;}
+  .to-top:hover{transform:translateY(-3px);}
+
+  /* ---------- 页脚 ---------- */
+  .site-footer{background:#132a2c;color:#c3d6d3;padding:2.6rem 0 1.4rem;margin-top:2rem;}
+  .footer-grid{
+    display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;
+  }
+  .site-footer h3{font-size:.95rem;color:#fff;margin-bottom:.7rem;letter-spacing:.03em;}
+  .site-footer p,.site-footer li{font-size:.85rem;line-height:1.9;color:#a9c1be;}
+  .site-footer a:hover{color:#fff;text-decoration:underline;}
+  .footer-bottom{
+    margin-top:2rem;padding-top:1.1rem;border-top:1px solid rgba(255,255,255,.12);
+    font-size:.8rem;color:#8ea8a4;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+  }
+
+  /* ---------- 响应式 ---------- */
+  @media (max-width:1024px){
+    .hero-grid{grid-template-columns:1fr;gap:2rem;}
+    .hero-visual{order:-1;}
+    .split{grid-template-columns:1fr;}
+    .cart-cta{grid-template-columns:1fr;}
+    .cta{grid-template-columns:1fr;}
+    .cta-actions{justify-content:flex-start;}
+    .footer-grid{grid-template-columns:1fr 1fr;}
+  }
+  @media (max-width:768px){
+    .burger{display:block;}
+    .search-wrap{display:none;}
+    .nav{
+      position:absolute;left:0;right:0;top:100%;
+      background:#fff;border-bottom:1px solid var(--line);
+      box-shadow:var(--shadow);
+      max-height:0;overflow:hidden;
+      transition:max-height .3s ease;
+    }
+    .nav.open{max-height:460px;}
+    .nav ul{flex-direction:column;align-items:stretch;padding:.6rem .9rem 1rem;gap:.15rem;}
+    .nav a{display:block;padding:.7rem .8rem;font-size:.95rem;}
+    .hero-stats{grid-template-columns:1fr 1fr;}
+    .footer-grid{grid-template-columns:1fr;}
+    .timeline{padding-left:1.2rem;}
+  }
+  @media (max-width:420px){
+    .hero-stats{grid-template-columns:1fr;}
+    .header-inner{gap:.5rem;}
+  }
+  @prefers-reduced-motion{
+    *{animation:none !important;transition:none !important;}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="#top" aria-label="每日大赛寸止大赛反差大赛首页"><span class="dot" aria-hidden="true"></span>每日大赛寸止大赛反差大赛</a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="site-nav">☰</button>
+    <nav class="nav" id="site-nav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#schedule">赛程日历</a></li>
+        <li><a href="#events">赛事档案</a></li>
+        <li><a href="#rules">赛制解析</a></li>
+        <li><a href="#people">选手档案</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">报名咨询</a></li>
+      </ul>
+    </nav>
+    <div class="search-wrap">
+      <input type="search" id="searchInput" placeholder="搜索赛事 / 选手 / 赛制" aria-label="搜索赛事内容">
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">2026 赛季 · 官方聚合页</span>
+        <h1 id="hero-title">每日大赛<span>寸止大赛</span>反差大赛一站掌握</h1>
+        <p class="hero-lead">
+          每日大赛坚持天天开赛、当日出结果的节奏；寸止大赛强调极限卡点与稳定输出；反差大赛则看重风格切换与临场反转。三个系列互为补充，共同构成完整的观赛与备赛体系。这里汇总赛程、赛制、选手档案与结果查询入口，方便参赛者与观众快速获取信息。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#events">浏览赛事档案</a>
+          <a class="btn btn-ghost" href="#join">获取报名方式</a>
+        </div>
+        <div class="hero-stats" aria-label="赛事概览数据">
+          <div class="stat"><b>365</b><span>每日大赛年度场次</span></div>
+          <div class="stat"><b>48</b><span>寸止大赛阶段赛</span></div>
+          <div class="stat"><b>24</b><span>反差大赛主题轮次</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1517649763962-0c623066013b?auto=format&fit=crop&w=1000&q=70" alt="每日大赛寸止大赛反差大赛赛场现场，选手在计时器前准备开赛">
+      </div>
+    </div>
+  </section>
+
+  <!-- 亮点 -->
+  <section aria-labelledby="feature-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Why</span>
+        <h2 id="feature-title">为什么关注这三类赛事</h2>
+        <p>每日大赛解决的是「天天有内容」，寸止大赛解决的是「怎么稳住」，反差大赛解决的是「怎么打破预期」。三者组合，既有日常陪伴感，也有竞技张力。</p>
+      </div>
+      <div class="highlights">
+        <article class="h-card">
+          <div class="h-icon" aria-hidden="true">⏱</div>
+          <h3>每日大赛节奏稳定</h3>
+          <p>每天固定时间段开放，当日提交、当日结算。适合希望长期保持状态、用日常积累换取排名提升的参与者。</p>
+        </article>
+        <article class="h-card">
+          <div class="h-icon" aria-hidden="true">🎯</div>
+          <h3>寸止大赛注重控制</h3>
+          <p>以精确卡点与限定条件为核心，考验临场判断力。赛制强调过程可复核，允许回看记录并复盘细节。</p>
+        </article>
+        <article class="h-card">
+          <div class="h-icon" aria-hidden="true">🔄</div>
+          <h3>反差大赛强调转折</h3>
+          <p>鼓励在既定主题下完成风格翻转，评分维度包含创意、完成度与观众反馈，是展示个人特色的舞台。</p>
+        </article>
+        <article class="h-card">
+          <div class="h-icon" aria-hidden="true">🌐</div>
+          <h3>统一赛程与档案</h3>
+          <p>三类赛事共用一套日程与选手档案，跨赛事查成绩、看历史表现都更直观，减少信息来回切换的成本。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 赛事档案（筛选 + 点赞收藏） -->
+  <section id="events" aria-labelledby="events-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Events</span>
+        <h2 id="events-title">赛事档案与主题轮次</h2>
+        <p>按赛事类型筛选想看的场次，也可以直接输入关键词搜索。点赞与收藏会即时反馈，便于你整理关注的赛事清单。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="赛事类型筛选">
+        <button class="tag is-active" data-filter="all">全部赛事</button>
+        <button class="tag" data-filter="daily">每日大赛</button>
+        <button class="tag" data-filter="cunzhi">寸止大赛</button>
+        <button class="tag" data-filter="fancha">反差大赛</button>
+      </div>
+
+      <div class="cards" id="eventCards">
+
+        <article class="card" data-type="daily" data-keywords="每日大赛 日常 排位 节奏 打卡">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=800&q=70" alt="每日大赛日常排位赛现场，参与者按签到顺序依次上场">
+            <span class="card-badge">每日大赛</span>
+          </div>
+          <div class="card-body">
+            <h3>每日大赛·常态排位轮</h3>
+            <p>面向所有注册参与者开放，按签到顺序依次上场，系统自动记录当日最佳成绩。适合稳定打磨基本功，队列秩序与时间观念同样计入综合表现。</p>
+            <div class="card-meta"><span>每日 19:30 开赛</span><span>名额 120 人</span></div>
+            <div class="card-foot">
+              <button class="icon-btn js-like" aria-label="点赞该赛事"><span>👍</span><span class="num">86</span></button>
+              <button class="icon-btn js-save" aria-label="收藏该赛事"><span>☆</span><span>收藏</span></button>
+              <button class="icon-btn js-share" data-title="每日大赛·常态排位轮" aria-label="分享该赛事">分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="cunzhi" data-keywords="寸止大赛 卡点 极限 稳定 精度">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1552674605-db6ffd4facb5?auto=format&fit=crop&w=800&q=70" alt="寸止大赛计时卡点环节，工作人员在计时设备旁记录成绩">
+            <span class="card-badge">寸止大赛</span>
+          </div>
+          <div class="card-body">
+            <h3>寸止大赛·极限卡点赛</h3>
+            <p>在限定区间内完成精确收束，误差越小得分越高。裁判席会同步复核时间轴，选手可申请一次成绩回看，用于确认关键节点是否判定准确。</p>
+            <div class="card-meta"><span>每周三 / 周六</span><span>误差门槛 ±0.2s</span></div>
+            <div class="card-foot">
+              <button class="icon-btn js-like" aria-label="点赞该赛事"><span>👍</span><span class="num">132</span></button>
+              <button class="icon-btn js-save" aria-label="收藏该赛事"><span>☆</span><span>收藏</span></button>
+              <button class="icon-btn js-share" data-title="寸止大赛·极限卡点赛" aria-label="分享该赛事">分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="fancha" data-keywords="反差大赛 风格切换 反转 创意 表达">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=800&q=70" alt="反差大赛主题轮次舞台，表演者在灯光下完成风格切换">
+            <span class="card-badge">反差大赛</span>
+          </div>
+          <div class="card-body">
+            <h3>反差大赛·风格翻转专场</h3>
+            <p>抽取主题后在规定时间内完成风格翻转，评分由创意、完成度与观众反馈三部分构成。反转是否自然、节奏是否合理，是拉开分差的关键。</p>
+            <div class="card-meta"><span>每双周周六</span><span>主题抽签制</span></div>
+            <div class="card-foot">
+              <button class="icon-btn js-like" aria-label="点赞该赛事"><span>👍</span><span class="num">174</span></button>
+              <button class="icon-btn js-save" aria-label="收藏该赛事"><span>☆</span><span>收藏</span></button>
+              <button class="icon-btn js-share" data-title="反差大赛·风格翻转专场" aria-label="分享该赛事">分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="daily" data-keywords="每日大赛 新秀 挑战 资格 入门">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1541534741688-6078c6bfb5c5?auto=format&fit=crop&w=800&q=70" alt="每日大赛新秀挑战日现场，新参与者排队等待资格确认">
+            <span class="card-badge">每日大赛</span>
+          </div>
+          <div class="card-body">
+            <h3>每日大赛·新秀挑战日</h3>
+            <p>专为首次参与每日大赛的选手设置，赛前提供简版规则说明与一次热身机会。当日成绩达到基准线后，可解锁后续正式排位轮的参赛资格。</p>
+            <div class="card-meta"><span>每月首个周日</span><span>基准线公开</span></div>
+            <div class="card-foot">
+              <button class="icon-btn js-like" aria-label="点赞该赛事"><span>👍</span><span class="num">63</span></button>
+              <button class="icon-btn js-save" aria-label="收藏该赛事"><span>☆</span><span>收藏</span></button>
+              <button class="icon-btn js-share" data-title="每日大赛·新秀挑战日" aria-label="分享该赛事">分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="cunzhi" data-keywords="寸止大赛 耐力 连续 稳定 长时">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1476480862126-209bfaa8edc8?auto=format&fit=crop&w=800&q=70" alt="寸止大赛连续回合制赛场，选手在长时段比赛中保持专注">
+            <span class="card-badge">寸止大赛</span>
+          </div>
+          <div class="card-body">
+            <h3>寸止大赛·连续回合耐力战</h3>
+            <p>多回合连续进行，每回合结束后仅留短暂调整时间。重点考察选手在疲劳累积下仍保持稳定输出的能力，回合间失误会被累计扣分。</p>
+            <div class="card-meta"><span>共 5 回合</span><span>回合间歇 90 秒</span></div>
+            <div class="card-foot">
+              <button class="icon-btn js-like" aria-label="点赞该赛事"><span>👍</span><span class="num">97</span></button>
+              <button class="icon-btn js-save" aria-label="收藏该赛事"><span>☆</span><span>收藏</span></button>
+              <button class="icon-btn js-share" data-title="寸止大赛·连续回合耐力战" aria-label="分享该赛事">分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="fancha" data-keywords="反差大赛 双人 协作 默契 对位">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1526676037777-05a232554f77?auto=format&fit=crop&w=800&q=70" alt="反差大赛双人协作对位赛，两位选手在场地中央配合完成动作">
+            <span class="card-badge">反差大赛</span>
+          </div>
+          <div class="card-body">
+            <h3>反差大赛·双人协作对位赛</h3>
+            <p>两人一组完成反差主题编排，强调互补与默契。一人负责铺垫，一人负责反转，换位节奏由双方自行设计，评审关注整体完成度与配合的自然程度。</p>
+            <div class="card-meta"><span>双人组队</span><span>自由编排</span></div>
+            <div class="card-foot">
+              <button class="icon-btn js-like" aria-label="点赞该赛事"><span>👍</span><span class="num">121</span></button>
+              <button class="icon-btn js-save" aria-label="收藏该赛事"><span>☆</span><span>收藏</span></button>
+              <button class="icon-btn js-share" data-title="反差大赛·双人协作对位赛" aria-label="分享该赛事">分享</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 赛制解析 -->
+  <section id="rules" aria-labelledby="rules-title">
+    <div class="container split">
+      <div>
+        <span class="eyebrow">Rules</span>
+        <h2 id="rules-title">三类赛事怎么比：赛制与评分逻辑</h2>
+        <p>虽然每日大赛、寸止大赛与反差大赛的侧重点不同，但底层逻辑一致：结果可复核、过程可回看、评分可解释。理解这套逻辑，比盲目刷场次更能提升成绩。</p>
+        <div class="rule-list">
+          <div class="rule">
+            <div class="rule-num" aria-hidden="true">1</div>
+            <div>
+              <h3>每日大赛：稳定率优先</h3>
+              <p>以当日成绩与近七天均值共同计算，避免单场爆发带来的偶然性。连续参与可获得稳定度加成，中断后需重新累计。</p>
+            </div>
+          </div>
+          <div class="rule">
+            <div class="rule-num" aria-hidden="true">2</div>
+            <div>
+              <h3>寸止大赛：精度与复核</h3>
+              <p>卡点误差、动作完整度、临场调整三项加权。选手可申请一次成绩回看，复核结果以裁判席最终记录为准。</p>
+            </div>
+          </div>
+          <div class="rule">
+            <div class="rule-num" aria-hidden="true">3</div>
+            <div>
+              <h3>反差大赛：创意与转折</h3>
+              <p>创意占四成、完成度占四成、观众反馈占两成。反转点需在赛前方案中标注，临场更改需说明理由。</p>
+            </div>
+          </div>
+          <div class="rule">
+            <div class="rule-num" aria-hidden="true">4</div>
+            <div>
+              <h3>跨赛事通用：公平与秩序</h3>
+              <p>统一签到、统一计时、统一公布。任何影响其他选手的行为都会被记录，情节严重者取消当场成绩并公示处理结果。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="split-img">
+        <img src="https://images.unsplash.com/photo-1521295147017-a9e6c1c9c6a6?auto=format&fit=crop&w=900&q=70" alt="每日大赛寸止大赛反差大赛赛制说明会现场，裁判组在讲解评分细则">
+      </div>
+    </div>
+  </section>
+
+  <!-- 赛程时间线 -->
+  <section id="schedule" aria-labelledby="schedule-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Schedule</span>
+        <h2 id="schedule-title">2026 年冬季赛程安排</h2>
+        <p>以下为当前赛季已确认的重要节点，实际安排可能因场地与设备调整，请以赛前公告为准。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <div class="tl-date">12 月 6 日 · 周日</div>
+          <h3>每日大赛新秀挑战日</h3>
+          <p>面向首次参与者开放的入门场次，赛前设有规则讲解与热身环节，达标者可进入正式排位队列。</p>
+        </div>
+        <div class="tl-item">
+          <div class="tl-date">12 月 9 日 · 周三</div>
+          <h3>寸止大赛极限卡点赛</h3>
+          <p>误差门槛维持 ±0.2 秒，裁判席将同步复核时间轴，成绩当场公示并保留回看记录。</p>
+        </div>
+        <div class="tl-item">
+          <div class="tl-date">12 月 19 日 · 周六</div>
+          <h3>反差大赛风格翻转专场</h3>
+          <p>主题抽签在赛前一小时进行，选手需在规定时间内提交翻转方案，评审重点观察反转的自然度。</p>
+        </div>
+        <div class="tl-item">
+          <div class="tl-date">12 月 27 日 · 周日</div>
+          <h3>年度三赛联合积分结算</h3>
+          <p>每日大赛、寸止大赛与反差大赛的年度积分在此汇总，公布年度综合榜与各系列单项榜。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 选手档案 -->
+  <section id="people" aria-labelledby="people-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">People</span>
+        <h2 id="people-title">选手与赛评档案</h2>
+        <p>他们分别代表了三种赛事的典型风格：稳定型、精控型与创意型。档案包含近期表现与个人特点，供备赛参考。</p>
+      </div>
+      <div class="people">
+        <article class="person">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=600&q=70" alt="每日大赛稳定型选手林知远，专注完成日常排位训练">
+          <div class="person-info">
+            <span class="person-role">每日大赛 · 稳定型</span>
+            <h3>林知远</h3>
+            <p>连续参与两百余天，近七天均值长期保持在上游。风格偏稳，擅长用节奏控制降低失误率，是稳定率机制下的典型样本。</p>
+          </div>
+        </article>
+        <article class="person">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=600&q=70" alt="寸止大赛精控型选手苏晚，在计时卡点训练中专注观察误差">
+          <div class="person-info">
+            <span class="person-role">寸止大赛 · 精控型</span>
+            <h3>苏晚</h3>
+            <p>连续回合赛中失误率最低，临场调整反应快。她习惯在间歇期快速复盘上一回合的偏差，再决定下一回合的策略。</p>
+          </div>
+        </article>
+        <article class="person">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=600&q=70" alt="反差大赛创意型选手周隼，在舞台灯光下准备风格翻转表演">
+          <div class="person-info">
+            <span class="person-role">反差大赛 · 创意型</span>
+            <h3>周隼</h3>
+            <p>擅长在铺垫阶段埋下线索，反转时一击到位。双人协作场次中常担任执行方，与搭档配合默契，整体完成度高。</p>
+          </div>
+        </article>
+        <article class="person">
+          <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=600&q=70" alt="每日大赛寸止大赛反差大赛裁判组赛评人陈墨，在记录席核对当日成绩">
+          <div class="person-info">
+            <span class="person-role">裁判组 · 赛评人</span>
+            <h3>陈墨</h3>
+            <p>负责三类赛事的评分复核与争议处理。他主张评分必须能对应到具体节点，任何扣分都要给出可回看的依据。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 入坑建议（文字内容扩展） -->
+  <section aria-labelledby="guide-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Guide</span>
+        <h2 id="guide-title">备赛建议：从熟悉节奏到形成风格</h2>
+        <p>不少参与者一上来就同时报名三类赛事，结果精力被分散。更稳妥的路径是先在一个系列里站稳，再逐步扩展。</p>
+      </div>
+      <div class="highlights">
+        <article class="h-card">
+          <div class="h-icon" aria-hidden="true">①</div>
+          <h3>先用每日大赛建立习惯</h3>
+          <p>每日大赛的价值在于频率。连续参与两周后，你会对自己的平均水平和波动区间有清晰认知，这比单场高分更重要。</p>
+        </article>
+        <article class="h-card">
+          <div class="h-icon" aria-hidden="true">②</div>
+          <h3>再用寸止大赛打磨精度</h3>
+          <p>把每日大赛中暴露的波动点带进寸止大赛验证。卡点误差与回合耐力会迫使你关注细节，而不是只看整体感觉。</p>
+        </article>
+        <article class="h-card">
+          <div class="h-icon" aria-hidden="true">③</div>
+          <h3>最后用反差大赛表达个性</h3>
+          <p>有了稳定的基础与可控的误差，才有底气谈创意。反差大赛更适合作为阶段性总结，展示你在风格上的取舍与判断。</p>
+        </article>
+        <article class="h-card">
+          <div class="h-icon" aria-hidden="true">④</div>
+          <h3>善用回看与档案记录</h3>
+          <p>成绩回看与选手档案是最容易被忽略的部分。把每次异常都记下来，下一轮就能提前避开同类问题。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head" style="text-align:center;margin-left:auto;margin-right:auto;">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faq-title">常见问题</h2>
+        <p>关于报名、赛程与成绩查询的高频疑问，点击即可展开。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">每日大赛、寸止大赛和反差大赛可以同时报名吗？<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>可以，但需要留意时间冲突。每日大赛为日常场次，通常不会与后两者的专项场次重叠；若同一时段出现冲突，系统会在报名时提示并允许调整其中一场。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">寸止大赛的误差标准会临时变化吗？<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>误差门槛在赛前公告中明确，赛季内保持稳定。如因设备原因确需调整，会提前发布说明并同步更新到赛事档案页，已报名选手将收到提醒。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">反差大赛的主题是随机抽取还是提前公布？<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>专场主题在赛前一小时抽签确定，保证公平性。选手有固定时间准备翻转方案，超时未提交视为放弃当轮创意分。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">对成绩有疑问该如何申请复核？<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>当场成绩公示后可在规定时间内提出回看申请，每场限一次。复核由非当场执裁的裁判完成，结果以书面记录为准并同步到个人档案。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">新手第一次参加应该选哪个赛事？<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>建议从每日大赛的新秀挑战日开始。门槛友好、节奏清晰，达标后可以自然过渡到正式排位轮，再考虑寸止大赛与反差大赛。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="join" aria-labelledby="join-title">
+    <div class="container">
+      <div class="cta">
+        <div>
+          <h2 id="join-title">准备加入每日大赛寸止大赛反差大赛？</h2>
+          <p>报名入口在每场赛事开放前 48 小时开启，名额按提交顺序确认。提前完成资料核对，可以避免临场手忙脚乱。需要咨询赛程或赛制细节，也可以通过页面下方的方式联系我们。</p>
+        </div>
+        <div class="cta-actions">
+          <a class="btn btn-ghost" href="#events">查看可报名场次</a>
+          <button class="btn btn-ghost" id="copyLink">复制页面链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>每日大赛寸止大赛反差大赛</h3>
+        <p>聚合三大赛事系列的官方信息页面，提供赛程日历、赛制解析、选手档案与成绩查询服务。内容持续更新，以赛前公告为最终依据。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#schedule">赛程日历</a></li>
+          <li><a href="#events">赛事档案</a></li>
+          <li><a href="#rules">赛制解析</a></li>
+          <li><a href="#people">选手档案</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>赛事系列</h3>
+        <ul>
+          <li><a href="#events">每日大赛</a></li>
+          <li><a href="#events">寸止大赛</a></li>
+          <li><a href="#events">反差大赛</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与支持</h3>
+        <ul>
+          <li>咨询邮箱：hello@events-portal.example</li>
+          <li>服务时间：每日 10:00–22:00</li>
+          <li>复核申请：赛后 24 小时内</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 每日大赛寸止大赛反差大赛 · 保留所有权利</span>
+      <span>页面更新于 2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toaster" id="toaster" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('site-nav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.textContent = open ? '✕' : '☰';
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        nav.classList.remove('open');
+        burger.setAttribute('aria-expanded','false');
+        burger.textContent = '☰';
+      }
+    });
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(nav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  function updateActive(){
+    var scrollY = window.scrollY + 130;
+    var idx = 0;
+    sections.forEach(function(sec, i){
+      if(sec.offsetTop <= scrollY) idx = i;
+    });
+    navLinks.forEach(function(a,i){ a.classList.toggle('active', i === idx); });
+  }
+  window.addEventListener('scroll', updateActive, {passive:true});
+  updateActive();
+
+  /* 卡片类型筛选 */
+  var tags = document.querySelectorAll('.tag');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#eventCards .card'));
+  var searchInput = document.getElementById('searchInput');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var keyword = (searchInput ? searchInput.value : '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var typeMatch = (activeFilter === 'all') || (card.dataset.type === activeFilter);
+      var text = (card.textContent + ' ' + (card.dataset.keywords || '')).toLowerCase();
+      var keyMatch = !keyword || text.indexOf(keyword) !== -1;
+      var show = typeMatch && keyMatch;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    var tip = document.getElementById('emptyTip');
+    if(visible === 0){
+      if(!tip){
+        tip = document.createElement('div');
+        tip.id = 'emptyTip';
+        tip.className = 'empty-tip';
+        tip.textContent = '没有找到匹配的赛事，试试其他关键词或切换赛事类型。';
+        document.getElementById('eventCards').appendChild(tip);
+      }
+    } else if(tip){
+      tip.remove();
+    }
+  }
+
+  tags.forEach(function(tag){
+    tag.addEventListener('click', function(){
+      tags.forEach(function(t){ t.classList.remove('is-active'); });
+      tag.classList.add('is-active');
+      activeFilter = tag.dataset.filter;
+      applyFilter();
+    });
+  });
+
+  if(searchInput){
+    searchInput.addEventListener('input', applyFilter);
+    searchInput.addEventListener('keydown', function(e){
+      if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+    });
+  }
+
+  /* 点赞 / 收藏 / 分享 */
+  function toast(msg){
+    var t = document.getElementById('toaster');
+    t.textContent = msg;
+    t.classList.add('show');
+    clearTimeout(t._timer);
+    t._timer = setTimeout(function(){ t.classList.remove('show'); }, 1900);
+  }
+
+  document.querySelectorAll('.js-like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var n = parseInt(numEl.textContent, 10);
+      var liked = btn.classList.toggle('is-liked');
+      numEl.textContent = liked ? n + 1 : n - 1;
+      toast(liked ? '已点赞，感谢支持' : '已取消点赞');
+    });
+  });
+
+  document.querySelectorAll('.js-save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('is-saved');
+      var label = btn.querySelectorAll('span')[1];
+      btn.querySelector('span').textContent = saved ? '★' : '☆';
+      if(label) label.textContent = saved ? '已收藏' : '收藏';
+      toast(saved ? '已加入收藏清单' : '已移出收藏清单');
+    });
+  });
+
+  document.querySelectorAll('.js-share').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var title = btn.dataset.title || '赛事';
+      if(navigator.share){
+        navigator.share({title: title, url: location.href}).catch(function(){
+          toast('分享已取消或失败');
+        });
+      } else {
+        toast('已生成分享提示：' + title);
+      }
+    });
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyLink');
+  if(copyBtn){
+    copyBtn.addEventListener('click', function(){
+      var url = location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){ toast('链接已复制到剪贴板'); },
+          function(){ toast('复制失败，请手动复制地址栏链接'); });
+      } else {
+        var ta = document.createElement('textarea');
+        ta.value = url; document.body.appendChild(ta); ta.select();
+        try{ document.execCommand('copy'); toast('链接已复制到剪贴板'); }
+        catch(e){ toast('复制失败，请手动复制地址栏链接'); }
+        document.body.removeChild(ta);
+      }
+    });
+  }
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item.open').forEach(function(o){
+        o.classList.remove('open');
+        o.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 520);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "每日大赛寸止大赛反差大赛",
+  "url": "https://example.com/",
+  "description": "每日大赛、寸止大赛与反差大赛的官方聚合页，提供赛程、赛制、选手档案、报名与结果查询。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "每日大赛寸止大赛反差大赛赛事组",
+    "email": "hello@events-portal.example"
+  },
+  "dateModified": "2026-12-03"
+}
+</script>
+
+</body>
+</html>
